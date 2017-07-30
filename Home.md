@@ -1,4 +1,4 @@
-Welcome to the carousel wiki!
+![](https://drive.google.com/open?id=0B-FEkrHUPBsfMHRBaWtkR0todkE)Welcome to the carousel wiki!
 
 [](https://media.giphy.com/media/xT39CUeif79mnovG2Q/giphy.gif)
 
